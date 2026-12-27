@@ -82,4 +82,4 @@ Entity, skripty a názvy příkazů nahraďte vlastními.
 Pokud tlačítku `channels`, `keypad`, `sound` nebo `source` přiřadíte příkaz, krátký stisk ho provede a panel se otevře podržením.
 
 ## Poděkování
-Děkuji autorovi [madmicio](https://github.com/madmicio) a přispěvatelům projektu [LG-WebOS-Remote-Control]
+Děkuji autorovi [madmicio](https://github.com/madmicio) a přispěvatelům projektu [LG-WebOS-Remote-Control] Vzhled této karty je inspirován jejich prací.
