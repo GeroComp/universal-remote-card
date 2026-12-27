@@ -1,3 +1,4 @@
+<p align="center"><img src="https://raw.githubusercontent.com/GeroComp/universal-remote-card/main/logo.png" width="128" alt="Logo"></p>
 # Universal Remote Card
 
 [![Přidat do Home Assistantu](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=GeroComp&repository=universal-remote-card&category=plugin)
