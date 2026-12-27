@@ -1,6 +1,6 @@
 # Universal Remote Card
 
-[![Otevřít v HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=GeroComp&repository=universal-remote-card&category=plugin)
+[![Přidat do Home Assistantu](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=GeroComp&repository=universal-remote-card&category=plugin)
 
 Univerzální dálkový ovladač pro Home Assistant. Každému tlačítku můžete přiřadit vlastní skript nebo Broadlink příkaz.
 
@@ -13,10 +13,12 @@ Univerzální dálkový ovladač pro Home Assistant. Každému tlačítku může
 - Černý, bílý nebo systémový vzhled, vlastní barvy a velikost
 - Podržení šipek, hlasitosti a programů příkaz opakuje, podržení Domů spustí Menu
 
-## Instalace přes HACS
-1. Klikněte na tlačítko **Otevřít v HACS** nahoře. Ručně: HACS → ⋮ → Vlastní repozitáře → `https://github.com/GeroComp/universal-remote-card`, typ **Dashboard**.
+## Instalace přes Marketplace (Home Assistant 2026.11 a novější)
+1. Klikněte na tlačítko nahoře. Ručně: **Nastavení → Marketplace → Vlastní repozitáře** a přidejte `https://github.com/GeroComp/universal-remote-card`, typ **Dashboard**.
 2. Stáhněte **Universal Remote Card**.
 3. Obnovte stránku a přidejte na panel kartu **Universal Remote Card (Broadlink)**.
+
+Na verzi 2026.10 a starší použijte HACS: ⋮ → Vlastní repozitáře, stejná adresa a typ.
 
 ## Ruční instalace
 1. Zkopírujte `universal-remote-card.js` do `/config/www/`.
@@ -80,7 +82,4 @@ Entity, skripty a názvy příkazů nahraďte vlastními.
 Pokud tlačítku `channels`, `keypad`, `sound` nebo `source` přiřadíte příkaz, krátký stisk ho provede a panel se otevře podržením.
 
 ## Poděkování
-Děkuji autorovi [madmicio](https://github.com/madmicio) a přispěvatelům projektu [LG-WebOS-Remote-Control](https://github.com/madmicio/LG-WebOS-Remote-Control). Vzhled této karty je inspirován jejich prací.
-
-## Licence
-MIT, viz soubor [LICENSE](LICENSE).
+Děkuji autorovi [madmicio](https://github.com/madmicio) a přispěvatelům projektu [LG-WebOS-Remote-Control]
