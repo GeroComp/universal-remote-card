@@ -4,6 +4,8 @@
 
 Univerzální dálkový ovladač pro Home Assistant. Každému tlačítku můžete přiřadit vlastní skript nebo Broadlink příkaz.
 
+![Náhled ovladače: černý vzhled, bílý vzhled a číselná klávesnice](preview.png)
+
 ## Funkce
 - Výběr skriptů přímo ve vizuálním editoru
 - Přímé Broadlink příkazy (název naučeného příkazu nebo `b64:` kód) a režim učení
